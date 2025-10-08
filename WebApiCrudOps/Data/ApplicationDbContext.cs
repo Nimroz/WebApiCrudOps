@@ -1,0 +1,16 @@
+﻿using Microsoft.EntityFrameworkCore;
+using WebApiCrudOps.Models.Entities;
+
+namespace WebApiCrudOps.Data
+{
+    public class ApplicationDbContext : DbContext
+    {
+
+        public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options)
+        {
+
+        }
+
+        public DbSet<Employee> Employees { get; set; }
+    }
+}
